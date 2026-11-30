@@ -6,7 +6,7 @@ Interested in software development, Python, web technologies and automation. Ope
 
 ## Resume
 
-- [Download PDF](./Maksym_Kuzmenko_Resume_2026.pdf)
+- [Download PDF](./Maksym_Kuzmenko_CV.pdf)
 
 ## Links
 
