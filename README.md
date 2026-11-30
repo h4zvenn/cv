@@ -1,12 +1,19 @@
-# Maksym Kuzmenko — CV
+# Maksym Kuzmenko — Resume
 
-Professional résumé for junior software development roles, with a focus on Python, backend development and automation.
+Junior Software Developer based in Gorzów Wielkopolski, Poland.
 
-## Résumé
+Interested in software development, Python, web technologies and automation. Open to junior positions and internships.
 
-[View or download the PDF](./H4ZVENN_Junior_Backend_Developer.pdf)
+## Resume
+
+- [Download PDF](./Maksym_Kuzmenko_Resume_2026.pdf)
 
 ## Links
 
-- [GitHub profile](https://github.com/h4zvenn)
-- [Portfolio website](https://kuzmenko.vip)
+- [GitHub](https://github.com/h4zvenn)
+- [LinkedIn](https://www.linkedin.com/in/h4zvenn)
+- [Portfolio](https://kuzmenko.vip)
+
+## Contact
+
+offkuzmenko@gmail.com
