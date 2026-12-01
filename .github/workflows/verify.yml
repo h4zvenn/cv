@@ -12,9 +12,8 @@ jobs:
         run: sudo apt-get update && sudo apt-get install -y poppler-utils
       - name: Validate single-page searchable PDF
         run: |
-          pdfinfo Maksym_Kuzmenko_CV.pdf | grep -E '^Pages:[[:space:]]+1
-
+          pdfinfo Maksym_Kuzmenko_CV.pdf | grep -E '^Pages:[[:space:]]+1$'
           pdftotext Maksym_Kuzmenko_CV.pdf /tmp/resume.txt
           grep -F 'Trionix Assistant' /tmp/resume.txt
           grep -F 'Trionix Gaming' /tmp/resume.txt
-          grep -F 'Education' /tmp/resume.txt -i
+          grep -Fi 'Education' /tmp/resume.txt
