@@ -3,7 +3,33 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 function render(d){
- const profile=["<!-- Generated from h4zvenn/cv: profile.json. Edit the source, not this file. -->","",`# ${d.name}`,"",`**${d.headline}**`,``,d.location,"",`[Resume (PDF)](${d.resume}) · [Website](${d.website}) · [LinkedIn](${d.linkedin}) · [Email](mailto:${d.email})`,"","## About","",d.summary,"","## Technical skills","",...d.skills.map(([k,v])=>`- **${k}:** ${v}`),"","## Selected projects","",...d.projects.flatMap(p=>[`### ${p.name}`,"",p.description,"",`**Stack:** ${p.stack}`,"",...p.bullets.map(b=>`- ${b}`),"",p.url?`[${p.visibility==="Live website"?"Visit website":"Live guide"}](${p.url})${p.repository?` · [Source code](${p.repository})`:""}`:p.visibility,""]),d.other,"","---","","[Resume source and update instructions](https://github.com/h4zvenn/cv)",""].join("\n");
+ const profile = [
+  "<!-- Generated from h4zvenn/cv: profile.json. Edit the source, not this file. -->", "",
+  `<div align="center">
+
+# ${d.name}
+
+**${d.headline}**
+
+Python · Web Development · Automation
+
+${d.location}
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-24292F?style=flat-square&logo=googlechrome&logoColor=white)](${d.website})
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](${d.github})
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](${d.linkedin})
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(d.email)})
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)](${d.telegram})
+[![Resume](https://img.shields.io/badge/Resume-PDF-333333?style=flat-square)](${d.resume.replace('/blob/','/raw/')})
+
+</div>`,
+  "", "## About me", "", d.summary, "", "## Technical skills", "",
+  ...[["Python","3776AB","python","white"],["JavaScript","F7DF1E","javascript","black"],["HTML5","E34F26","html5","white"],["CSS3","1572B6","css3","white"],["PowerShell","5391FE","","white"],["Git","F05032","git","white"]].filter(([name])=>d.skills.some(([,value])=>value.split(', ').includes(name==='HTML5'?'HTML':name==='CSS3'?'CSS':name))).map(([name,color,logo,ink])=>`![${name}](https://img.shields.io/badge/${name}-${color}?style=flat-square${logo?'&logo='+logo+'&logoColor='+ink:''})`),
+  "", ...d.skills.filter(([name])=>name!=="Languages").map(([name,value])=>`**${name}:** ${value}`+"\n"),
+  "## Selected projects", "", "Trionix is my collection of practical automation tools and technical resources.", "",
+  ...d.projects.flatMap(p=>[`### ${p.name}`,"",p.description,"",...p.bullets.map(b=>`- ${b}`),"",p.stack.split(", ").map(s=>"`"+s+"`").join(" · "),"",p.url?`[${p.visibility==="Live website"?"Visit website":"Live guide"}](${p.url})${p.repository?` · [Repository](${p.repository})`:""}`:p.visibility,""]),
+  d.other,"","---","","[Resume source and update instructions](https://github.com/h4zvenn/cv)",""
+ ].join("\n");
  const cvReadme=["<!-- Generated from profile.json. -->","",`# ${d.name} — Resume`,"",`**${d.headline}**`,"",d.location,"",d.summary,"","[Download English CV (PDF)](./Maksym_Kuzmenko_CV.pdf) · [GitHub Profile]("+d.github+") · [LinkedIn]("+d.linkedin+") · [Website]("+d.website+")","","## Updating","", "Edit `profile.json`, then run `node scripts/build.mjs`. The script regenerates this README, the English PDF and `generated/profile-README.md`.","", "To update the GitHub profile, run `node scripts/build.mjs --profile-dir ../h4zvenn` with the profile repository checked out beside this repository. Review and commit each repository separately. No token, network request or automatic push is required.","","Run `node scripts/build.mjs --check` to verify that all generated files match the source.",""].join("\n");
  const esc=s=>Array.from(s).map(c=>{const n=c.charCodeAt(0);if(n>255)throw new Error("Unsupported PDF character "+c);return n>127?"\\"+n.toString(8).padStart(3,"0"):["\\","(",")"].includes(c)?"\\"+c:c;}).join("");
  const commands=[];let y=800;
