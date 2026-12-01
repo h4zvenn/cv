@@ -1,19 +1,19 @@
+<!-- Generated from profile.json. -->
+
 # Maksym Kuzmenko — Resume
 
-Junior Software Developer based in Gorzów Wielkopolski, Poland.
+**Junior Software Developer | Python & Automation**
 
-Interested in software development, Python, web technologies and automation. Open to junior positions and internships.
+Gorzów Wielkopolski, Poland
 
-## Resume
+I build Python automation tools, Telegram bots and web interfaces through personal projects. I am looking for my first software development role, with a focus on backend development and automation.
 
-- [Download PDF](./Maksym_Kuzmenko_CV.pdf)
+[Download English CV (PDF)](./Maksym_Kuzmenko_CV.pdf) · [GitHub Profile](https://github.com/h4zvenn) · [LinkedIn](https://www.linkedin.com/in/h4zvenn) · [Website](https://kuzmenko.vip)
 
-## Links
+## Updating
 
-- [GitHub](https://github.com/h4zvenn)
-- [LinkedIn](https://www.linkedin.com/in/h4zvenn)
-- [Portfolio](https://kuzmenko.vip)
+Edit `profile.json`, then run `node scripts/build.mjs`. The script regenerates this README, the English PDF and `generated/profile-README.md`.
 
-## Contact
+To update the GitHub profile, run `node scripts/build.mjs --profile-dir ../h4zvenn` with the profile repository checked out beside this repository. Review and commit each repository separately. No token, network request or automatic push is required.
 
-offkuzmenko@gmail.com
+Run `node scripts/build.mjs --check` to verify that all generated files match the source.

@@ -1,0 +1,71 @@
+{
+  "name": "Maksym Kuzmenko",
+  "headline": "Junior Software Developer | Python & Automation",
+  "location": "Gorzów Wielkopolski, Poland",
+  "email": "offkuzmenko@gmail.com",
+  "github": "https://github.com/h4zvenn",
+  "linkedin": "https://www.linkedin.com/in/h4zvenn",
+  "website": "https://kuzmenko.vip",
+  "resume": "https://github.com/h4zvenn/cv/blob/main/Maksym_Kuzmenko_CV.pdf",
+  "summary": "I build Python automation tools, Telegram bots and web interfaces through personal projects. I am looking for my first software development role, with a focus on backend development and automation.",
+  "skills": [
+    [
+      "Languages",
+      "Python, JavaScript, HTML, CSS, PowerShell"
+    ],
+    [
+      "Tools",
+      "Git, GitHub, VS Code, Python virtual environments"
+    ],
+    [
+      "Practical skills",
+      "API integration, debugging, configuration, automated testing"
+    ],
+    [
+      "Currently learning",
+      "FastAPI, SQL, PostgreSQL, Docker"
+    ]
+  ],
+  "projects": [
+    {
+      "name": "Trionix Assistant",
+      "stack": "Python, Telegram Bot API, PowerShell",
+      "description": "A personal Telegram assistant for Windows diagnostics and Obsidian notes.",
+      "bullets": [
+        "Restricts PC actions to authorized users and predefined commands.",
+        "Captures text and voice notes in Markdown; includes configuration checks and tests."
+      ],
+      "visibility": "Private project"
+    },
+    {
+      "name": "Trionix Gaming",
+      "stack": "Markdown, Jekyll, HTML, CSS, JavaScript",
+      "description": "A bilingual PC gaming guide focused on reversible changes and repeatable benchmarks.",
+      "bullets": [
+        "Maintains English and Russian guides with automated site and link checks.",
+        "Developing a local Python-based content editor for articles and navigation."
+      ],
+      "visibility": "Public project",
+      "url": "https://h4zvenn.github.io/trionix-gaming/",
+      "repository": "https://github.com/h4zvenn/trionix-gaming"
+    },
+    {
+      "name": "kuzmenko.vip",
+      "stack": "HTML, CSS, JavaScript",
+      "description": "A Polish-language website for web development and computer support services.",
+      "bullets": [
+        "Built responsive pages, demonstration projects and a contact form."
+      ],
+      "visibility": "Live website",
+      "url": "https://kuzmenko.vip"
+    }
+  ],
+  "education": {
+    "school": "Mohyliv-Podilskyi Installation and Economics College",
+    "program": "Vocational studies in electrical work (Electrician)",
+    "dates": "2020-2024",
+    "location": "Mohyliv-Podilskyi, Vinnytsia Region, Ukraine"
+  },
+  "languages": "Ukrainian and Russian: native | Polish: A2 | English: A2",
+  "other": "Other personal projects in development include Trionix Control (Windows diagnostics) and Trionix AI (local AI workspace)."
+}
